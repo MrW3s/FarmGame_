@@ -1,0 +1,4 @@
+# Assets Directory
+
+This directory contains game assets like textures, sounds, and fonts.
+Currently, the game uses libGDX's built-in rendering without external assets.
